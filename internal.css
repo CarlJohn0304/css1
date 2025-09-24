@@ -1,0 +1,19 @@
+.educ {
+    font-size: 50px;
+    color:blueviolet
+}
+.personal {
+    font-size: 70px;
+    color: aqua;
+}
+.awards {
+    font-size: 50px;
+    color: bisque;
+}
+.skills {
+    font-size: 50px;
+    color: green
+}
+#Information {
+    background-color: plum
+}
